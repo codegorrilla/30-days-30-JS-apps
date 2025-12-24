@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1.0" />
+		<title>Weather App | JS</title>
+		<link
+			rel="preconnect"
+			href="https://fonts.gstatic.com"
+			crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+			rel="stylesheet" />
+		<link
+			href="./css/app.css"
+			rel="stylesheet" />
+	</head>
+	<body>
+		<div class="card">
+			<div class="search">
+				<input
+					type="text"
+					name="city-name"
+					placeholder="enter city name"
+					spellcheck="false" />
+				<button>
+					<img
+						src="./img/search-icon.png"
+						alt="search" />
+				</button>
+			</div>
+			<div class="error"></div>
+			<div class="weather">
+				<img
+					src="./img/wi-cloudy.svg"
+					alt="cloudy"
+					class="weather-icon" />
+				<h1 class="temp">22°C</h1>
+				<h2 class="city">Kolkata</h2>
+				<div class="details">
+					<div class="col">
+						<img
+							src="./img/wi-day-haze.svg"
+							alt="humid" />
+						<div>
+							<p class="humidity">50%</p>
+							<p>Humidity</p>
+						</div>
+					</div>
+					<div class="col">
+						<img
+							src="./img/wi-wind-deg.svg"
+							alt="windy" />
+						<div>
+							<p class="wind">15km/h</p>
+							<p>Wind Speed</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<hgroup class="roboto-black--regular">
+			<h4>City weather app</h4>
+			<p>
+				powered with <span class="large-caps italic">gsap</span> | made by
+				codegorrilla
+			</p>
+		</hgroup>
+
+		<script
+			src="./js/app.js"
+			type="module"></script>
+	</body>
+</html>
